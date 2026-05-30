@@ -1,0 +1,24 @@
+/* Global reset - transparent background for desktop pet */
+:root {
+  background: transparent !important;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  background: transparent !important;
+  overflow: hidden;
+  width: 100%;
+  height: 100%;
+}
+
+#app {
+  background: transparent !important;
+  width: 100%;
+  height: 100%;
+}
